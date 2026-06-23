@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liftverse Gym - Modern fitness facility dedicated to premium strength, high-intensity workouts, and elite conditioning. Start your transformation today.">
+    <title>Liftverse | Elevate Your Limits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                LIFT<span>VERSE</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#classes" class="nav-link">Classes</a></li>
+                <li><a href="#calculator" class="nav-link">BMI Calc</a></li>
+                <li><a href="#memberships" class="nav-link">Pricing</a></li>
+                <li><a href="#trainers" class="nav-link">Trainers</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#memberships" class="btn btn-outline">Join Now</a>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                &#9776;
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content fade-in">
+                    <div class="hero-badge">
+                        <span>●</span> The Elite Training Hub
+                    </div>
+                    <h1 class="hero-title">
+                        Elevate <br>Your <span class="text-gradient">Limits</span>
+                    </h1>
+                    <p class="hero-description">
+                        Step into a premium environment designed to accelerate your growth, boost your performance, and rebuild your mindset. Liftverse is where limits disappear.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#memberships" class="btn btn-primary">Start Training</a>
+                        <a href="#classes" class="btn btn-outline">Explore Classes</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <div class="visual-outline"></div>
+                    <div class="visual-glow"></div>
+                    <div class="visual-image-wrapper">
+                        <div class="gym-stats">
+                            <div class="stat-box">
+                                <div class="stat-num">10<span>K+</span></div>
+                                <div class="stat-label">Members</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-num">50<span>+</span></div>
+                                <div class="stat-label">Coaches</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-num">100<span>%</span></div>
+                                <div class="stat-label">Results</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-title-wrapper fade-in">
+                <span class="subtitle">Why Choose Us</span>
+                <h2 class="section-title">The Liftverse Edge</h2>
+                <p class="section-desc">We combine premium hardware with intelligent coaching to deliver an unmatched fitness experience.</p>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card fade-in">
+                    <div class="feature-icon-box">
+                        ⚡
+                    </div>
+                    <h3>24/7 Access</h3>
+                    <p>Train on your schedule. Our biometric access system guarantees premium security and flexibility 365 days a year.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card fade-in">
+                    <div class="feature-icon-box">
+                        🎯
+                    </div>
+                    <h3>Elite Coaching</h3>
+                    <p>Work 1-on-1 with certified fitness experts who build personalized training and nutritional roadmaps just for you.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card fade-in">
+                    <div class="feature-icon-box">
+                        ⚙️
+                    </div>
+                    <h3>Top Gear</h3>
+                    <p>Maximize performance with high-end, custom-engineered equipment designed for bodybuilding, powerlifting, and athletics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="classes-section">
+        <div class="container">
+            <div class="section-title-wrapper fade-in">
+                <span class="subtitle">Our Program</span>
+                <h2 class="section-title">Featured Classes</h2>
+                <p class="section-desc">Explore a wide variety of professionally curated workout styles optimized for all skill levels.</p>
+            </div>
+            
+            <div class="classes-tabs fade-in">
+                <button class="class-tab-btn active" data-filter="all">All Programs</button>
+                <button class="class-tab-btn" data-filter="strength">Strength</button>
+                <button class="class-tab-btn" data-filter="cardio">Cardio Burn</button>
+                <button class="class-tab-btn" data-filter="mind-body">Mind & Body</button>
+            </div>
+
+            <div class="classes-grid">
+                <!-- Class 1 -->
+                <div class="class-card fade-in" data-category="strength">
+                    <div class="class-visual-panel">
+                        <div class="class-deco-bg"></div>
+                        <div class="class-deco-bg-alt"></div>
+                        <div class="class-icon-wrapper">🏋️‍♂️</div>
+                    </div>
+                    <div class="class-card-body">
+                        <div class="class-meta">
+                            <span>Strength</span>
+                            <span>60 Min</span>
+                        </div>
+                        <h3>Powerlifting Elite</h3>
+                        <p>Focus on structural strength, optimal lifting mechanics, and breaking personal records in squat, bench, and deadlift.</p>
+                        <div class="class-footer">
+                            <div class="class-trainer">
+                                <div class="class-trainer-icon">JS</div>
+                                <span>John Steel</span>
+                            </div>
+                            <a href="#memberships" class="class-link">Join Class →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 2 -->
+                <div class="class-card fade-in" data-category="strength">
+                    <div class="class-visual-panel">
+                        <div class="class-deco-bg"></div>
+                        <div class="class-deco-bg-alt"></div>
+                        <div class="class-icon-wrapper">💪</div>
+                    </div>
+                    <div class="class-card-body">
+                        <div class="class-meta">
+                            <span>Conditioning</span>
+                            <span>45 Min</span>
+                        </div>
+                        <h3>CrossFit Alpha</h3>
+                        <p>High-intensity functional training designed to build athletic endurance, agility, and overall body power.</p>
+                        <div class="class-footer">
+                            <div class="class-trainer">
+                                <div class="class-trainer-icon">JS</div>
+                                <span>John Steel</span>
+                            </div>
+                            <a href="#memberships" class="class-link">Join Class →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 3 -->
+                <div class="class-card fade-in" data-category="cardio">
+                    <div class="class-visual-panel">
+                        <div class="class-deco-bg"></div>
+                        <div class="class-deco-bg-alt"></div>
+                        <div class="class-icon-wrapper">🏃‍♀️</div>
+                    </div>
+                    <div class="class-card-body">
+                        <div class="class-meta">
+                            <span>Cardio</span>
+                            <span>50 Min</span>
+                        </div>
+                        <h3>HIIT Ignite</h3>
+                        <p>Fast-paced interval circuits configured to torch body fat, enhance VO2 max, and build explosive stamina.</p>
+                        <div class="class-footer">
+                            <div class="class-trainer">
+                                <div class="class-trainer-icon">SS</div>
+                                <span>Sarah Swift</span>
+                            </div>
+                            <a href="#memberships" class="class-link">Join Class →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 4 -->
+                <div class="class-card fade-in" data-category="cardio">
+                    <div class="class-visual-panel">
+                        <div class="class-deco-bg"></div>
+                        <div class="class-deco-bg-alt"></div>
+                        <div class="class-icon-wrapper">🥊</div>
+                    </div>
+                    <div class="class-card-body">
+                        <div class="class-meta">
+                            <span>Cardio</span>
+                            <span>60 Min</span>
+                        </div>
+                        <h3>Stamina Box</h3>
+                        <p>Learn dynamic punching patterns, core conditioning drills, and shadowboxing sequences for full-body coordination.</p>
+                        <div class="class-footer">
+                            <div class="class-trainer">
+                                <div class="class-trainer-icon">SS</div>
+                                <span>Sarah Swift</span>
+                            </div>
+                            <a href="#memberships" class="class-link">Join Class →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 5 -->
+                <div class="class-card fade-in" data-category="mind-body">
+                    <div class="class-visual-panel">
+                        <div class="class-deco-bg"></div>
+                        <div class="class-deco-bg-alt"></div>
+                        <div class="class-icon-wrapper">🧘</div>
+                    </div>
+                    <div class="class-card-body">
+                        <div class="class-meta">
+                            <span>Mind & Body</span>
+                            <span>60 Min</span>
+                        </div>
+                        <h3>Vinyasa Flow</h3>
+                        <p>Develop flexibility, core stability, and deep breath alignment with a fluid, challenging sequence of poses.</p>
+                        <div class="class-footer">
+                            <div class="class-trainer">
+                                <div class="class-trainer-icon">MM</div>
+                                <span>Marcus Zen</span>
+                            </div>
+                            <a href="#memberships" class="class-link">Join Class →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class 6 -->
+                <div class="class-card fade-in" data-category="mind-body">
+                    <div class="class-visual-panel">
+                        <div class="class-deco-bg"></div>
+                        <div class="class-deco-bg-alt"></div>
+                        <div class="class-icon-wrapper">🤸‍♀️</div>
+                    </div>
+                    <div class="class-card-body">
+                        <div class="class-meta">
+                            <span>Mind & Body</span>
+                            <span>45 Min</span>
+                        </div>
+                        <h3>Core & Stretch</h3>
+                        <p>Target stabilizing muscle groups to optimize posture, relieve stiffness, and build a powerful, resilient center.</p>
+                        <div class="class-footer">
+                            <div class="class-trainer">
+                                <div class="class-trainer-icon">MM</div>
+                                <span>Marcus Zen</span>
+                            </div>
+                            <a href="#memberships" class="class-link">Join Class →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section id="calculator" class="calculator-section">
+        <div class="container">
+            <div class="calculator-grid">
+                <div class="calculator-info fade-in">
+                    <span class="subtitle">Calculate Your BMI</span>
+                    <h2>Check Your Fitness Status</h2>
+                    <p>Body Mass Index (BMI) is a simple measurement that uses your height and weight to work out if your weight is healthy. Calculate yours below to see how it matches our standard fitness metrics.</p>
+                    
+                    <div class="bmi-metrics-table">
+                        <div class="bmi-row" id="row-under">
+                            <span>Underweight</span>
+                            <span>Below 18.5</span>
+                        </div>
+                        <div class="bmi-row" id="row-normal">
+                            <span>Normal Weight</span>
+                            <span>18.5 - 24.9</span>
+                        </div>
+                        <div class="bmi-row" id="row-over">
+                            <span>Overweight</span>
+                            <span>25.0 - 29.9</span>
+                        </div>
+                        <div class="bmi-row" id="row-obese">
+                            <span>Obese</span>
+                            <span>30.0 and Above</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-card fade-in">
+                    <div class="unit-toggle">
+                        <button class="unit-btn active" id="btn-metric">Metric (kg/cm)</button>
+                        <button class="unit-btn" id="btn-imperial">Imperial (lbs/in)</button>
+                    </div>
+
+                    <form class="calc-form" id="bmi-form">
+                        <!-- Height input -->
+                        <div class="input-group">
+                            <label for="calc-height" id="label-height">Height (cm)</label>
+                            <div class="input-wrapper">
+                                <input type="number" id="calc-height" placeholder="e.g. 175" min="1" required>
+                                <span class="input-unit" id="unit-height">cm</span>
+                            </div>
+                        </div>
+
+                        <!-- Weight input -->
+                        <div class="input-group">
+                            <label for="calc-weight" id="label-weight">Weight (kg)</label>
+                            <div class="input-wrapper">
+                                <input type="number" id="calc-weight" placeholder="e.g. 70" min="1" required>
+                                <span class="input-unit" id="unit-weight">kg</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-glow">Calculate BMI</button>
+                    </form>
+
+                    <!-- Results block -->
+                    <div class="bmi-result-box" id="bmi-result">
+                        <span class="result-label">Your BMI is:</span>
+                        <div class="result-val" id="bmi-val">22.8</div>
+                        <div class="result-status" id="bmi-status">Normal Weight</div>
+                        <p class="result-advice" id="bmi-advice">You are in a healthy weight range. Maintain your activity level!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Memberships Section -->
+    <section id="memberships" class="pricing-section">
+        <div class="container">
+            <div class="section-title-wrapper fade-in">
+                <span class="subtitle">Pricing Plans</span>
+                <h2 class="section-title">Choose Your Tier</h2>
+                <p class="section-desc">Select a plan that aligns with your routine and goals. No hidden contracts, cancel anytime.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Base Plan -->
+                <div class="pricing-card fade-in">
+                    <div class="price-header">
+                        <div class="tier-name">Base Access</div>
+                        <div class="price-title">$29<span>/ mo</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Access to gym floor & equipment</li>
+                        <li>Standard locker room access</li>
+                        <li>Free high-speed WiFi</li>
+                        <li class="disabled">All group fitness classes</li>
+                        <li class="disabled">1-on-1 personal coaching session</li>
+                        <li class="disabled">Sauna & Recovery Lounge</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Choose Base</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card popular fade-in">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="price-header">
+                        <div class="tier-name">Pro Conditioning</div>
+                        <div class="price-title">$59<span>/ mo</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Access to gym floor & equipment</li>
+                        <li>Standard locker room access</li>
+                        <li>Free high-speed WiFi</li>
+                        <li>All group fitness classes</li>
+                        <li>1 custom training roadmap</li>
+                        <li class="disabled">Sauna & Recovery Lounge</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Go Pro Today</a>
+                </div>
+
+                <!-- Elite Plan -->
+                <div class="pricing-card fade-in">
+                    <div class="price-header">
+                        <div class="tier-name">Elite Performance</div>
+                        <div class="price-title">$99<span>/ mo</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Access to gym floor & equipment</li>
+                        <li>VIP locker room access</li>
+                        <li>Free high-speed WiFi</li>
+                        <li>All group fitness classes</li>
+                        <li>Weekly 1-on-1 personal training</li>
+                        <li>Unlimited Sauna & Recovery Lounge</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Go Elite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers-section">
+        <div class="container">
+            <div class="section-title-wrapper fade-in">
+                <span class="subtitle">Meet The Team</span>
+                <h2 class="section-title">Certified Coaches</h2>
+                <p class="section-desc">Learn from world-class athletes, powerlifters, and yoga masters committed to your growth.</p>
+            </div>
+            
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card fade-in">
+                    <div class="trainer-photo-box">
+                        <div class="trainer-avatar-graphics">
+                            <div class="avatar-ring"></div>
+                            <div class="avatar-ring-alt"></div>
+                            <div class="avatar-inner">JS</div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">Head of Strength</span>
+                        <h3>John Steel</h3>
+                        <div class="trainer-socials">
+                            <a href="#" class="trainer-social-link" aria-label="Instagram">IG</a>
+                            <a href="#" class="trainer-social-link" aria-label="Twitter">TW</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 -->
+                <div class="trainer-card fade-in">
+                    <div class="trainer-photo-box">
+                        <div class="trainer-avatar-graphics">
+                            <div class="avatar-ring"></div>
+                            <div class="avatar-ring-alt"></div>
+                            <div class="avatar-inner">SS</div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">HIIT & Endurance</span>
+                        <h3>Sarah Swift</h3>
+                        <div class="trainer-socials">
+                            <a href="#" class="trainer-social-link" aria-label="Instagram">IG</a>
+                            <a href="#" class="trainer-social-link" aria-label="Twitter">TW</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainer 3 -->
+                <div class="trainer-card fade-in">
+                    <div class="trainer-photo-box">
+                        <div class="trainer-avatar-graphics">
+                            <div class="avatar-ring"></div>
+                            <div class="avatar-ring-alt"></div>
+                            <div class="avatar-inner">MZ</div>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">Yoga & Conditioning</span>
+                        <h3>Marcus Zen</h3>
+                        <div class="trainer-socials">
+                            <a href="#" class="trainer-social-link" aria-label="Instagram">IG</a>
+                            <a href="#" class="trainer-social-link" aria-label="Twitter">TW</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2>Ready to Build Your Legacy?</h2>
+                <p>Register online today or visit any of our central facilities for a free premium tour. No pressure, just performance.</p>
+                <a href="#memberships" class="btn btn-primary">Claim Free Day Pass</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo-col">
+                    <a href="#home" class="logo">
+                        LIFT<span>VERSE</span>
+                    </a>
+                    <p>Next-generation physical evolution and premium training ecosystems. Built for performers.</p>
+                    <div class="footer-social-links">
+                        <a href="#" class="footer-social-btn" aria-label="Facebook">FB</a>
+                        <a href="#" class="footer-social-btn" aria-label="Instagram">IG</a>
+                        <a href="#" class="footer-social-btn" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#calculator">BMI Calculator</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#memberships">Pricing Plans</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                        <li><a href="#">Gym Policies</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter-col">
+                    <h4>Stay Updated</h4>
+                    <p>Sign up to receive exclusive workout programs, class releases, and early gym announcements.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Liftverse updates!'); this.reset();">
+                        <input type="email" placeholder="Enter your email" required aria-label="Newsletter Email">
+                        <button type="submit" class="btn btn-primary">Join</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Liftverse Fitness. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#">Terms &amp; Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
